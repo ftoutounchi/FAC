@@ -1,0 +1,11 @@
+{
+  "wifi_ssid": "FAC_Local",
+  "wifi_pass": "12345678",
+  "load_speed": 1200.0,
+  "unload_speed": 1500.0,
+  "change_speed": 800.0,
+  "distance_switcher_to_switch": 150.0,
+  "distance_switch_to_extruder": 450.0,
+  "stall_threshold": 60,
+  "current_ma": 800
+}
